@@ -10,7 +10,7 @@ function addTask(title, priority = 'medium') {
         createdAt: new Date().toISOString()
     };
     tasks.push(task);
-    console.log(`Added the following task: ${title} [${priority}]`);
+    console.log(`Added task: ${title} [${priority}]`);
     return task;
 }
 
@@ -18,7 +18,7 @@ function completeTask(id) {
     const task = tasks.find(t => t.id === id);
     if (task) {
         task.completed = true;
-        console.log(`Completed the following task: ${task.title}`);
+        console.log(`Completed: ${task.title}`);
     }
 }
 
