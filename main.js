@@ -1,7 +1,7 @@
 // Task Manager
 const tasks = [];
 
-function addTask(title, priority = 'medium') {
+function addTask(title, priority = 'low') {
     const task = {
         id: tasks.length + 1,
         title,
